@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these files, please cite them as below."
+title: "Lean proof of Conjecture 2.9 of Niu, Lei and Tian on nested difference schemes"
+authors:
+  - family-names: Fong
+    given-names: Matthew
+    affiliation: "Tonbridge School, Tonbridge, UK"
+date-released: 2026-12-18
+version: "1.0.0"
+license: MIT
+keywords:
+  - difference schemes
+  - nested orthogonal arrays
+  - Lean 4
+  - Mathlib
+  - formal verification
