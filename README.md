@@ -1,5 +1,7 @@
 # Conjecture 2.9 of Niu, Lei and Tian on nested difference schemes
 
+Zenodo (permanent record of the note): [doi.org/10.5281/zenodo.25412085](https://doi.org/10.5281/zenodo.25412085)
+
 Lean 4 proof for the note ([PDF](paper/Fong-NLT-Conjecture-2.9.pdf)) *Nested difference schemes of strength three: a proof of Conjecture 2.9 of Niu, Lei and Tian* by Matthew Fong (Tonbridge School, Tonbridge, UK), December 2026.
 
 Conjecture 2.9 of Niu, Lei and Tian, *New results on nested orthogonal arrays* (arXiv:2612.25934), states that for every r ≥ 2 there is a difference scheme D₃((2r+1)², 4, 2r+1) containing a subarray D₃(r², 4, r).
